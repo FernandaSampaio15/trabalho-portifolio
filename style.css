@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1d1f24;
+    min-height: 100vh; /*Essencial: Garante que o body tenha a altura total da tela */
+    display: flex; /*Essencial: Habilita Flexbox */
+    flex-direction: column; /*Essencial: Permite que o header e o main fiquem um abaixo do outro */
+}
+
+/* Cabeçalho */
+
+header {
+    padding: 2rem 4rem; /* Espaçamento interno */
+    display: flex;
+    justify-content: space-between; /* Empurra os itens para as extremidades */
+    align-items: center; /* Alinha verticalmente no centro */
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration-line: underline;
+    text-decoration-color: #0097b2;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.5rem
+}
+
+header div {
+    display: flex;
+    gap: 1rem;
+}
+
+div img{
+    width: 2rem;
+    height: 2rem;
+}
+
+div button {
+    background-color: #0097b2;
+    padding: 0.2rem 1rem 0.2rem 1rem;
+    border: none;
+    font-weight: bold;
+}
+
+
+/* Conteúdo Principal */
+
+main {
+    flex-grow: 1; /* Faz com que o main ocupe o espaço restante */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    text-align: center; /* Centraliza o texto dentro da seção */
+}
+
+#inicio {
+    display: flex;
+    flex-direction: column; /* Coloca o H1, H2 e botão um abaixo do outro */
+    align-items: center; /* Centraliza os elementos internos (H1, H2, botão) horizontalmente */
+    text-align: center; /* Garante que o texto dentro dos elementos seja centralizado */
+}
+
+#inicio h1 {
+    color: #0097b2;
+    font-size: 10rem;
+    text-shadow: 3px 3px 20px #005463;
+}
+
+#inicio h2 {
+    color: white;
+    font-size: 5rem;
+    text-shadow: 2px 2px 2px #005463;
+    margin-top: -4rem;
+}
+
+#inicio button{
+    border: 5px solid #0097b2;
+    background-color: transparent;
+    padding: 1.5rem 4rem 1.5rem 4rem;
+    cursor: pointer;
+    margin-top: 4rem;
+}
+
+#inicio button a {
+    color: #6ce5e8;
+    font-weight: bold;
+    text-decoration-line: none;
+}
+
+/* Seção Sobre Mim */
