@@ -7,28 +7,28 @@
 body {
     background-color: #1d1f24;
     min-height: 100vh; /*Essencial: Garante que o body tenha a altura total da tela */
-    display: flex; /*Essencial: Habilita Flexbox */
-    flex-direction: column; /*Essencial: Permite que o header e o main fiquem um abaixo do outro */
+    display: flex; 
+    flex-direction: column;
 }
 
 /* Cabeçalho */
 
 header {
-    padding: 2rem 4rem; /* Espaçamento interno */
+    padding: 2rem 4rem; 
     display: flex;
     justify-content: space-between; /* Empurra os itens para as extremidades */
     align-items: center; /* Alinha verticalmente no centro */
     width: 100%;
 }
 
-nav ul {
+nav#conteudo-esquerdo-cab ul {
     display: flex;
     gap: 2rem;
     list-style: none;
     font-weight: bold;
 }
 
-nav a {
+nav#conteudo-esquerdo-cab a {
     color: white;
     text-decoration-line: underline;
     text-decoration-color: #0097b2;
@@ -36,23 +36,33 @@ nav a {
     text-underline-offset: 0.5rem
 }
 
-header div {
+header nav#conteudo-direito-cab {
     display: flex;
     gap: 1rem;
 }
 
-div img{
+nav#conteudo-direito-cab img{
     width: 2rem;
     height: 2rem;
 }
 
-div button {
+nav#conteudo-direito-cab button {
     background-color: #0097b2;
     padding: 0.2rem 1rem 0.2rem 1rem;
     border: none;
     font-weight: bold;
+    cursor: pointer;
 }
 
+nav#conteudo-esquerdo-cab a:hover {
+    color: #0097b2;
+    text-shadow: 3px 3px 20px #005463;
+}
+
+nav#conteudo-direito-cab button:hover {
+    background-color: #003d47;
+    color: white;
+}
 
 /* Conteúdo Principal */
 
@@ -62,14 +72,15 @@ main {
     flex-direction: column;
     justify-content: center; /* Centraliza horizontalmente */
     align-items: center; /* Centraliza verticalmente */
-    text-align: center; /* Centraliza o texto dentro da seção */
+    text-align: center; 
 }
 
 #inicio {
     display: flex;
-    flex-direction: column; /* Coloca o H1, H2 e botão um abaixo do outro */
+    flex-direction: column; 
     align-items: center; /* Centraliza os elementos internos (H1, H2, botão) horizontalmente */
-    text-align: center; /* Garante que o texto dentro dos elementos seja centralizado */
+    text-align: center; 
+    margin-top: 7rem;
 }
 
 #inicio h1 {
