@@ -6,7 +6,7 @@
 
 body {
     background-color: #1d1f24;
-    min-height: 100vh; /*Essencial: Garante que o body tenha a altura total da tela */
+    min-height: 100vh; 
     display: flex; 
     flex-direction: column;
 }
@@ -16,8 +16,8 @@ body {
 header {
     padding: 2rem 4rem; 
     display: flex;
-    justify-content: space-between; /* Empurra os itens para as extremidades */
-    align-items: center; /* Alinha verticalmente no centro */
+    justify-content: space-between; 
+    align-items: center; 
     width: 100%;
 }
 
@@ -122,7 +122,7 @@ main {
 }
 
 section#inicio div:hover {
-    box-shadow: #005463 3px 3px 3px 3px;
+    box-shadow: #005463 3px 3px 3px 3px; /*Colocar no notion*/
 }
 
 /* SESSÃO SOBRE MIM */
@@ -130,9 +130,9 @@ section#inicio div:hover {
 section#sobre-mim {
     display: flex;
     align-items: center;
+    /*justify-content: space-around;*/ /*PERGUNTAR AO PROFESSOR*/
     width: 100%;
-    margin: 20rem;
-    position: relative;
+    margin-top: 20rem;
 }
 
 /* Conteúdo esquerdo do sobre mim */
@@ -162,13 +162,13 @@ section#conteudo-esquerdo-sobre-mim p#texto {
     display: block;
     height: 25rem;
     width: 45rem;
-    word-wrap: break-word;
-    overflow: auto;
+    word-wrap: break-word; /*Colocar no notion*/
+    overflow: auto; /*Colocar no notion*/
     padding: 1rem;
     color: white;
     border: 9px solid transparent; 
-    border-image: linear-gradient(to bottom, #1cb3db, #2735b6); 
-    border-image-slice: 1;
+    border-image: linear-gradient(to bottom, #1cb3db, #2735b6); /*Colocar no notion*/
+    border-image-slice: 1; /*Colocar no notion*/
 }
 
 /* Conteúdo direito do sobre mim */
@@ -185,3 +185,233 @@ figure#conteudo-direito-sobre-mim img {
 }
 
 /* SESSÃO PORTIFÓLIO */
+
+section#portifolio {
+    width: 100%;
+    margin-top: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section#portifolio h2 {
+    font-size: 7rem;
+    color: white;
+    text-decoration: underline #1cb3db solid 5px;
+    text-underline-offset: 0.7rem;
+}
+
+section#portifolio nav {
+    display: flex;
+    align-items: baseline; /*NOTION*/
+    justify-content: space-around; /*Substituiu o center*/
+    /*gap: 15rem;*/
+    border: 3px solid #003d47;
+    position: static;
+}
+
+section#portifolio div {
+    border: 3px solid #003d47;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+section#portifolio img {
+    height: 25rem;
+    width: 30rem;
+    border: 1px solid transparent;
+    border-radius: 25px;
+}
+
+section#portifolio figcaption {
+    display: block;
+    border: 3px solid #003d47;
+    width: 30rem;
+    word-wrap: break-word;
+    overflow: auto;
+    color: white;
+}
+
+/* SKILLS */
+
+section#skills {
+    width: 100%;
+    margin-top: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section#skills h2 {
+    font-size: 7rem;
+    color: white;
+    text-decoration: underline #1cb3db solid 5px;
+    text-underline-offset: 0.7rem;
+}
+
+/*Soft Skills*/
+section#soft-skill {
+    display: flex;
+    justify-content: space-around;
+    gap: 20rem;
+    border: 3px solid #003d47;
+}
+
+section#soft-skill p {
+    color: white;
+    display: block;
+    height: 15rem;
+    width: 20rem;
+    border: 3px solid #003d47;
+    overflow: auto;
+    word-wrap: break-word;
+    justify-content: first baseline;
+}
+
+/*Hard Skills*/
+section#hard-skill {
+    display: flex;
+    justify-content: space-around;
+}
+
+section#hard-skill img {
+    height: 7rem;
+    width: 7rem;
+}
+
+section#hard-skill p {
+    color: white;
+    font-weight: bolder;
+    font-size: 2rem;
+}
+
+/*CONTATO*/
+
+section#contato {
+    width: 100%;
+    margin: 20rem 0rem 5rem 0rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+section#contato h2 {
+    font-size: 7rem;
+    color: white;
+    text-decoration: underline #1cb3db solid 5px;
+    text-underline-offset: 0.7rem;
+}
+
+div#container-contato {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+/*Lado esquerdo*/
+div#conteudo-esquerdo-contato {
+    border: 5px solid transparent;
+    border-image: linear-gradient(to top, #15368d, #24c1dd); 
+    border-image-slice: 1;
+    width: 50%;
+}
+
+div#conteudo-esquerdo-contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+div#conteudo-esquerdo-contato fieldset {
+    display: flex;
+    justify-content: left;
+    gap: 2rem;
+    border: none;
+}
+
+div#conteudo-esquerdo-contato label {
+    color: #6ce5e8;
+    font-weight: bold;
+}
+
+div#conteudo-esquerdo-contato input {
+    background-color: #424242;
+    border: 1px solid #424242;
+    border-radius: 5px;
+}
+
+fieldset#especifico {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+fieldset#especifico textarea {
+    background-color: #424242;
+    border: 1px solid #424242;
+    border-radius: 5px;
+    color: aliceblue;
+}
+
+fieldset#especifico button {
+    background-color: #0096b2;
+    border: 1px solid #0097b2;
+    border-radius: 5px;
+    height: 2rem;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*Firulinhas*/
+fieldset#especifico button:hover {
+    background-color: #005463;
+    border: 1px solid #005463;
+    transition: 1s;
+}
+
+/*Lado direito*/
+div#conteudo-direito-contato {
+    border: 5px solid transparent;
+    border-image: linear-gradient(to top, #15368d, #24c1dd); 
+    border-image-slice: 1;
+    width: 30rem;
+}
+
+div#conteudo-direito-contato div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+div#conteudo-direito-contato h3 {
+    color: white;
+    font-size: 2rem;
+}
+
+div#conteudo-direito-contato img {
+    height: 20rem;
+    width: 20rem;
+    border: 1px solid transparent;
+    border-radius: 20px;
+}
+
+/*RODAPÉ*/
+
+footer {
+    background-color: #0097b2;
+    height: 5rem;
+    text-align: center;
+}
+
+footer p {
+    color: #1d1f24;
+    font-weight: bold;
+    padding-top: 2rem;
+}
