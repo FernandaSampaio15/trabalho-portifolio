@@ -98,6 +98,7 @@ main {
     color: #0097b2;
     font-size: 10rem;
     text-shadow: 3px 3px 20px #005463;
+    text-transform: uppercase;
 }
 
 #inicio h2 {
@@ -139,7 +140,6 @@ section#sobre-mim {
 section#sobre-mim section#conteudo-esquerdo-sobre-mim {
     display: flex;
     flex-direction: column;
-    border: 4px solid #003d47;
     width: 50%;
 }
 
@@ -175,7 +175,6 @@ section#conteudo-esquerdo-sobre-mim p#texto {
 figure#conteudo-direito-sobre-mim  {
     display: flex;
     justify-content: center;
-    border: 4px solid #003d47;
     width: 50%;
 }
 
@@ -206,12 +205,10 @@ section#portifolio nav {
     align-items: baseline; /*NOTION*/
     justify-content: space-around; /*Substituiu o center*/
     /*gap: 15rem;*/
-    border: 3px solid #003d47;
     position: static;
 }
 
 section#portifolio div {
-    border: 3px solid #003d47;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -227,7 +224,6 @@ section#portifolio img {
 
 section#portifolio figcaption {
     display: block;
-    border: 3px solid #003d47;
     width: 30rem;
     word-wrap: break-word;
     overflow: auto;
@@ -256,7 +252,6 @@ section#soft-skill {
     display: flex;
     justify-content: space-around;
     gap: 20rem;
-    border: 3px solid #003d47;
 }
 
 section#soft-skill p {
@@ -264,7 +259,6 @@ section#soft-skill p {
     display: block;
     height: 15rem;
     width: 20rem;
-    border: 3px solid #003d47;
     overflow: auto;
     word-wrap: break-word;
     justify-content: first baseline;
