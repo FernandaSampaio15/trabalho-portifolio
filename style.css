@@ -9,6 +9,11 @@ body {
     min-height: 100vh; 
     display: flex; 
     flex-direction: column;
+    font-family: 'Public Sans', sans-serif;
+}
+
+.titulo-sessoes {
+    margin-bottom: 4rem;
 }
 
 /* CABEÇALHO */
@@ -19,6 +24,9 @@ header {
     justify-content: space-between; 
     align-items: center; 
     width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 /*Conteúdo esquerdo do cabeçalho*/
@@ -81,7 +89,8 @@ main {
     flex-direction: column;
     justify-content: center; 
     align-items: center; 
-    text-align: center; 
+    text-align: center;
+    gap: 25rem; 
 }
 
 /* INÍCIO */
@@ -91,13 +100,19 @@ main {
     flex-direction: column; 
     align-items: center; 
     text-align: center; 
-    margin-top: 7rem;
+    margin-top: 10rem;
+}
+
+#inicio hgroup {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
 }
 
 #inicio h1 {
     color: #0097b2;
     font-size: 10rem;
-    text-shadow: 3px 3px 20px #005463;
+    text-shadow: 3px 3px 40px #005463;
     text-transform: uppercase;
 }
 
@@ -133,7 +148,6 @@ section#sobre-mim {
     align-items: center;
     /*justify-content: space-around;*/ /*PERGUNTAR AO PROFESSOR*/
     width: 100%;
-    margin-top: 20rem;
 }
 
 /* Conteúdo esquerdo do sobre mim */
@@ -187,7 +201,6 @@ figure#conteudo-direito-sobre-mim img {
 
 section#portifolio {
     width: 100%;
-    margin-top: 20rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -234,7 +247,6 @@ section#portifolio figcaption {
 
 section#skills {
     width: 100%;
-    margin-top: 20rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -285,7 +297,7 @@ section#hard-skill p {
 
 section#contato {
     width: 100%;
-    margin: 20rem 0rem 5rem 0rem;
+    margin-bottom: 5rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
