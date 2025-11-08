@@ -128,7 +128,7 @@ main {
     background-color: transparent;
     padding: 1.5rem 4rem 1.5rem 4rem;
     cursor: pointer;
-    margin-top: 4rem;
+    margin-top: 5rem;
 }
 
 #inicio div a {
@@ -144,6 +144,7 @@ section#inicio div:hover {
 /* SESSÃO SOBRE MIM */
 
 section#sobre-mim {
+    padding-top: 10rem;
     display: flex;
     align-items: center;
     /*justify-content: space-around;*/ /*PERGUNTAR AO PROFESSOR*/
@@ -204,6 +205,8 @@ section#portifolio {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding-top: 10rem;
+
 }
 
 section#portifolio h2 {
@@ -250,6 +253,8 @@ section#skills {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding-top: 10rem;
+
 }
 
 section#skills h2 {
