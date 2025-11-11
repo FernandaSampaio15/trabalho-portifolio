@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #1d1f24;
+    background: linear-gradient(90deg, #1d1f24, #071742,#1d1f24);
     min-height: 100vh; 
     display: flex; 
     flex-direction: column;
@@ -13,7 +13,7 @@ body {
 }
 
 .titulo-sessoes {
-    margin-bottom: 4rem;
+    margin-bottom: 4.5rem;
 }
 
 /* CABEÇALHO */
@@ -147,7 +147,6 @@ section#sobre-mim {
     padding-top: 10rem;
     display: flex;
     align-items: center;
-    /*justify-content: space-around;*/ /*PERGUNTAR AO PROFESSOR*/
     width: 100%;
 }
 
@@ -196,6 +195,8 @@ figure#conteudo-direito-sobre-mim  {
 figure#conteudo-direito-sobre-mim img {
     height: 37rem;
     width: 30rem;
+    border: 1px solid transparent;
+    border-radius: 5px;
 }
 
 /* SESSÃO PORTIFÓLIO */
@@ -220,15 +221,21 @@ section#portifolio nav {
     display: flex;
     align-items: baseline; /*NOTION*/
     justify-content: space-around; /*Substituiu o center*/
-    /*gap: 15rem;*/
     position: static;
 }
 
 section#portifolio div {
+    padding: 2rem 1rem;
+    border: 7px solid #2686a3;
+    border-radius: 10px;
+}
+
+section#portifolio figure {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 1rem;
 }
 
 section#portifolio img {
@@ -267,27 +274,41 @@ section#skills h2 {
 /*Soft Skills*/
 section#soft-skill {
     display: flex;
-    justify-content: space-around;
-    gap: 20rem;
+    justify-content: space-evenly;
+    align-items: flex-start;
 }
 
 section#soft-skill p {
     color: white;
     display: block;
+    padding: 2rem;
     height: 15rem;
-    width: 20rem;
+    width: 25rem;
     overflow: auto;
     word-wrap: break-word;
-    justify-content: first baseline;
+    border: 1px solid #003d47;
+    border-radius: 5px;
+}
+
+section#soft-skill span {
+    font-weight: bolder;
+    color: rgba(255, 0, 0, 0.61);
 }
 
 /*Hard Skills*/
 section#hard-skill {
     display: flex;
     justify-content: space-around;
+    padding-top: 5rem;
 }
 
-section#hard-skill img {
+section#hard-skill img.linguagem{
+    height: 7rem;
+    width: 7rem;
+}
+
+section#hard-skill img.barra{
+    margin-top: -2rem;
     height: 7rem;
     width: 7rem;
 }
