@@ -52,7 +52,7 @@
 
         
             <figure id="conteudo-direito-sobre-mim">
-                <img src="assets/A cat playing guitar.jpg" alt="Imagem sobre mim">
+                <img src="assets/gatinho-guitarra.jpg" alt="Imagem sobre mim">
             </figure>
 
         </section>
@@ -63,7 +63,7 @@
             <nav>
                 <div>
                     <figure>
-                        <a target="_blank" href="projects/Lampada - Atividade/"><img src="assets/Captura de tela lampada.png" alt="Projeto da Lâmpada"></a>
+                        <a target="_blank" href="projects/Lampada-Atividade/"><img src="assets/lampada.png" alt="Projeto da Lâmpada"></a>
                         <figcaption>
                             Projeto em que, a cada clique na lâmpada, ela acende e apaga iluminando uma parte do plano de fundo!
                         </figcaption>
@@ -71,7 +71,7 @@
                 </div>
                 <div>
                     <figure>
-                        <a target="_blank" href="projects/projeto-carro/"><img src="assets/Captura de tela carrinho.png" alt="Projeto do carro"></a>
+                        <a target="_blank" href="projects/projeto-carro/"><img src="assets/carrinho.png" alt="Projeto do carro"></a>
                         <figcaption>
                             Projeto onde se pode escolher a cor do carro que irá manipular, acelerando ou freiando ele!
                         </figcaption>
@@ -93,13 +93,13 @@
                 <div>
                     <img class="linguagem" src="assets/html.png" alt="Ícone do HTML">
                     <p>HTML</p>
-                    <img class="barra" src="assets/ChatGPT Image 11 de nov. de 2025, 12_51_24.png" alt="Barra de progresso">
+                    <img class="barra" src="assets/barra-progresso-80.png" alt="Barra de progresso">
                 </div>
 
                 <div>
                     <img class="linguagem" src="assets/css-3.png" alt="Ícone do CSS">
                     <p>CSS</p> 
-                    <img class="barra" src="assets/ChatGPT Image 11 de nov. de 2025, 12_51_24.png" alt="Barra de progresso">
+                    <img class="barra" src="assets/barra-progresso-80.png" alt="Barra de progresso">
                 </div>
 
                 <div>
@@ -123,22 +123,24 @@
 
             <div id="container-contato">
                 <div id="conteudo-esquerdo-contato">
-                    <form action="">
+                    <form id="meuFormulario">
                         <fieldset>
-                            <label for="">NOME:</label>
-                            <input type="text">
+                            <label for="nome">NOME:</label>
+                            <input id="nome" type="text" required>
                         </fieldset>
 
                         <fieldset>
-                            <label for="">EMAIL:</label>
-                            <input type="email">
+                            <label for="email">EMAIL:</label>
+                            <input id="email" type="email" required>
                         </fieldset>
 
                         <fieldset id="especifico">
-                            <label for="">MENSAGEM:</label>
-                            <textarea rows="15" cols="20" name="" id=""></textarea>
-                            <button>ENVIAR</button>
+                            <label for="mensagem">MENSAGEM:</label>
+                            <textarea rows="15" cols="20" name="mensagem" id="mensagem" required></textarea>
+                            <button type="submit" id="btn-formulario">ENVIAR</button>
                         </fieldset>
+
+                        <p id="feedback"></p>
                     </form>
                 </div>
 
