@@ -111,7 +111,7 @@ main {
 
 #inicio h1 {
     color: #0097b2;
-    font-size: 10rem;
+    font-size: clamp(4rem, 10vw, 10rem);        
     text-shadow: 3px 3px 40px #005463;
     text-transform: uppercase;
 }
@@ -165,7 +165,7 @@ section#conteudo-esquerdo-sobre-mim div {
 }
 
 section#conteudo-esquerdo-sobre-mim h2 {
-    font-size: 7rem;
+    font-size: clamp(2.5rem, 6vw, 7rem);
     color: white;
 }
 
