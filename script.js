@@ -44,3 +44,22 @@ function enviarFormulario(){
 
     form.reset();
 }
+
+let map;
+
+function initMap() {
+    // 1. Defina as coordenadas do local. (Exemplo: São Paulo)
+    // Para centralizar o mapa em outro lugar, altere estes valores.
+    const centerCoords = { lat: -10.947247, lng: -37.073082 }; 
+
+    map = new google.maps.Map(document.getElementById("map"), {
+        center: centerCoords,
+        zoom: 12, 
+    });
+
+    new google.maps.Marker({
+        position: centerCoords,
+        map: map,
+        title: "Aqui me Encontro!",
+    });
+}

@@ -428,9 +428,9 @@ div#conteudo-direito-contato h3 {
     font-size: 2rem;
 }
 
-div#conteudo-direito-contato img {
-    height: 20rem;
-    width: 20rem;
+div#conteudo-direito-contato div#map {
+    height: 26rem;
+    width: 100%;
     border: 1px solid transparent;
     border-radius: 20px;
 }
