@@ -253,15 +253,15 @@ section#portifolio figure {
 }
 
 section#portifolio img {
-    height: 25rem;
-    width: 30rem;
+    height: 20rem;
+    width: 20em;
     border: 1px solid transparent;
     border-radius: 25px;
 }
 
 section#portifolio figcaption {
     display: block;
-    width: 30rem;
+    width: 20rem;
     word-wrap: break-word;
     overflow: auto;
     color: white;
