@@ -173,17 +173,23 @@ section#conteudo-esquerdo-sobre-mim span {
     color: #0097b2;
 }
 
-section#conteudo-esquerdo-sobre-mim p#texto {
-    display: block;
+section#conteudo-esquerdo-sobre-mim div#texto {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
     height: 25rem;
     width: 45rem;
-    word-wrap: break-word; /*Colocar no notion*/
-    overflow: auto; /*Colocar no notion*/
-    padding: 1rem;
-    color: white;
+    padding: 2rem 1rem 1rem 1rem;
     border: 9px solid transparent; 
     border-image: linear-gradient(to bottom, #1cb3db, #2735b6); /*Colocar no notion*/
     border-image-slice: 1; /*Colocar no notion*/
+}
+
+div#texto p {
+    word-wrap: break-word; /*Colocar no notion*/
+    overflow: auto; /*Colocar no notion*/
+    color: white;
+    font-size: medium;
 }
 
 /* Conteúdo direito do sobre mim */
